@@ -1,0 +1,17 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Missing or empty input - all inputs low,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T02,reset=0 enable=0 input_a=0 input_b=1,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T03,reset=0 enable=0 input_a=1 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T04,Both inputs high but controller disabled,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T05,reset=0 enable=1 input_a=0 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T06,reset=0 enable=1 input_a=0 input_b=1,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T07,Enabled but only input_a high,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T08,"Normal input - enabled, both inputs high, no reset (only case expecting 1)",1,1,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T09,reset=1 enable=0 input_a=0 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T10,reset=1 enable=0 input_a=0 input_b=1,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T11,reset=1 enable=0 input_a=1 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T12,reset=1 enable=0 input_a=1 input_b=1,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T13,reset=1 enable=1 input_a=0 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T14,reset=1 enable=1 input_a=0 input_b=1,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T15,reset=1 enable=1 input_a=1 input_b=0,0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
+T16,"Constraint violation - reset high while enable and both inputs high, reset must win",0,0,PASS,evidence/simulation-log.txt and evidence/waveform.png
